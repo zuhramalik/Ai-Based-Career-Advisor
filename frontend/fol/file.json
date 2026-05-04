@@ -1,0 +1,2213 @@
+
+[
+  {
+    "questionId": "Q1",
+    "questionText": "What are your favorite subjects? (Select 1-2)",
+    "questionType": "multi-select",
+    "level": 1,
+    "isFirstQuestion": true,
+    "options": [
+      {
+        "optionId": "maths",
+        "optionText": "Mathematics",
+        "field": "Engineering",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q2_MATH_SCIENCE"
+      },
+      {
+        "optionId": "physics",
+        "optionText": "Physics",
+        "field": "Engineering",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q2_MATH_SCIENCE"
+      },
+      {
+        "optionId": "chemistry",
+        "optionText": "Chemistry",
+        "field": "Engineering",
+        "weight": 3,
+        "secondaryField": "Medical",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q2_MATH_SCIENCE"
+      },
+      {
+        "optionId": "biology",
+        "optionText": "Biology",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q2_MEDICAL"
+      },
+      {
+        "optionId": "computer_science",
+        "optionText": "Computer Science",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": "Engineering",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q2_TECH"
+      },
+      {
+        "optionId": "economics",
+        "optionText": "Economics",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q2_BUSINESS"
+      },
+      {
+        "optionId": "accounting",
+        "optionText": "Accounting",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q2_BUSINESS"
+      },
+      {
+        "optionId": "fine_arts",
+        "optionText": "Fine Arts / Drawing",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q2_ARTS"
+      },
+      {
+        "optionId": "english",
+        "optionText": "English / Literature",
+        "field": "Arts",
+        "weight": 3,
+        "secondaryField": "Business",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q2_ARTS"
+      },
+      {
+        "optionId": "pak_studies",
+        "optionText": "Pakistan Studies / History",
+        "field": "Arts",
+        "weight": 3,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q2_ARTS"
+      },
+      {
+        "optionId": "islamiat",
+        "optionText": "Islamiat / Ethics",
+        "field": "Arts",
+        "weight": 3,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q2_ARTS"
+      },
+      
+      {
+        "optionId": "sociology",
+        "optionText": "Sociology",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q2_ARTS"
+      },
+      {
+        "optionId": "psychology",
+        "optionText": "Psychology",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Medical",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q2_ARTS"
+      },
+      {
+        "optionId": "political_science",
+        "optionText": "Political Science",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q2_ARTS"
+      },
+      {
+        "optionId": "history",
+        "optionText": "History",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q2_ARTS"
+      },
+      {
+        "optionId": "law",
+        "optionText": "Law / Legal Studies",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q2_ARTS"
+      },
+      {
+        "optionId": "education",
+        "optionText": "Education / Teaching",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q2_ARTS"
+      }
+    ]
+  },
+  {
+    "questionId": "Q2_MATH_SCIENCE",
+    "questionText": "Which math/science topics interest you the most? (Select 1-2)",
+    "questionType": "multi-select",
+    "level": 2,
+    "options": [
+      {
+        "optionId": "algebra_calculus",
+        "optionText": "Algebra, Calculus & Formulas",
+        "field": "Engineering",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_TECH"
+      },
+      {
+        "optionId": "problem_solving",
+        "optionText": "Problem Solving & Logical Puzzles",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": "Engineering",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_TECH"
+      },
+      {
+        "optionId": "geometry",
+        "optionText": "Geometry, Shapes & Architecture",
+        "field": "Engineering",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_ARTS_TECH"  
+      },
+      {
+        "optionId": "mechanics",
+        "optionText": "Mechanics, Forces & Machines",
+        "field": "Engineering",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_ENGINEERING"
+      },
+      {
+        "optionId": "electronics",
+        "optionText": "Electronics, Circuits & Electricity",
+        "field": "Engineering",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 4,
+        "nextQuestionId": "Q3_TECH"
+      },
+      {
+        "optionId": "statistics",
+        "optionText": "Statistics & Probability",
+        "field": "Business", 
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_BUSINESS_DATA"  
+      }
+    ]
+  },
+  
+  {
+    "questionId": "Q3_BUSINESS_DATA",
+    "questionText": "Which data/business field interests you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "data_analyst",
+        "optionText": "Data Analyst",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "business_analyst",
+        "optionText": "Business Analyst",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "statistician",
+        "optionText": "Statistician",
+        "field": "Business",
+        "weight": 5,
+        "secondaryField": "CS",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "market_research",
+        "optionText": "Market Research Analyst",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+
+  {
+    "questionId": "Q3_ARTS_TECH",
+    "questionText": "Which creative-technical field appeals to you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "architect",
+        "optionText": "Architect",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Engineering",
+        "secondaryWeight": 4,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "interior_designer",
+        "optionText": "Interior Designer",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "landscape_architect",
+        "optionText": "Landscape Architect",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Engineering",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "urban_planner",
+        "optionText": "Urban Planner",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Engineering",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q2_MEDICAL",
+    "questionText": "Which health/medical areas fascinate you? (Select 1-2)",
+    "questionType": "multi-select",
+    "level": 2,
+    "options": [
+      {
+        "optionId": "human_body",
+        "optionText": "Human Body & Anatomy",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_MEDICAL"
+      },
+      {
+        "optionId": "diseases",
+        "optionText": "Diseases & Their Treatment",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_MEDICAL"
+      },
+      {
+        "optionId": "medicines",
+        "optionText": "Medicines & Pharmacy",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_MEDICAL_PHARMACY"
+      },
+      {
+        "optionId": "surgery",
+        "optionText": "Surgery & Operations",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_MEDICAL_SURGERY"
+      },
+      {
+        "optionId": "mental_health",
+        "optionText": "Mental Health & Psychology",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_MEDICAL_PSYCH"
+      },
+      {
+        "optionId": "child_care",
+        "optionText": "Child Care & Pediatrics",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_MEDICAL"
+      },
+      {
+        "optionId": "eye_care",
+        "optionText": "Eye Care & Vision",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_MEDICAL_SPECIALIST"
+      },
+      {
+        "optionId": "heart",
+        "optionText": "Heart & Cardiology",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_MEDICAL_SPECIALIST"
+      }
+    ]
+  },
+  {
+    "questionId": "Q2_TECH",
+    "questionText": "Which technology activities excite you? (Select 1-2)",
+    "questionType": "multi-select",
+    "level": 2,
+    "options": [
+      {
+        "optionId": "coding",
+        "optionText": "Coding / Programming",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_CS"
+      },
+      {
+        "optionId": "web_dev",
+        "optionText": "Building Websites",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_CS_WEB"
+      },
+      {
+        "optionId": "app_dev",
+        "optionText": "Creating Mobile Apps",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_CS_APP"
+      },
+      {
+        "optionId": "ai_ml",
+        "optionText": "Artificial Intelligence / Machine Learning",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_CS_ADV"
+      },
+      {
+        "optionId": "games",
+        "optionText": "Gaming / Game Development",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 4,
+        "nextQuestionId": "Q3_CS_GAME"
+      },
+      {
+        "optionId": "cybersecurity",
+        "optionText": "Cybersecurity / Ethical Hacking",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_CS_SECURITY"
+      },
+      {
+        "optionId": "data_science",
+        "optionText": "Data Science & Analytics",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_CS_DATA"
+      },
+      {
+        "optionId": "robotics",
+        "optionText": "Robotics & Automation",
+        "field": "Engineering",
+        "weight": 5,
+        "secondaryField": "CS",
+        "secondaryWeight": 4,
+        "nextQuestionId": "Q3_ENG_ROBOTICS"
+      }
+    ]
+  },
+  {
+    "questionId": "Q2_BUSINESS",
+    "questionText": "Which business activities interest you? (Select 1-2)",
+    "questionType": "multi-select",
+    "level": 2,
+    "options": [
+      {
+        "optionId": "marketing",
+        "optionText": "Marketing & Advertising",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_BUS_MARKETING"
+      },
+      {
+        "optionId": "finance",
+        "optionText": "Finance & Investment",
+        "field": "Business",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_BUS_FINANCE"
+      },
+      {
+        "optionId": "entrepreneurship",
+        "optionText": "Entrepreneurship / Startups",
+        "field": "Business",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_BUS_ENTREPRENEUR"
+      },
+      {
+        "optionId": "management",
+        "optionText": "Management & Leadership",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_BUS_MANAGEMENT"
+      },
+      {
+        "optionId": "accounting",
+        "optionText": "Accounting & Bookkeeping",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_BUS_ACCOUNTING"
+      },
+      {
+        "optionId": "hr",
+        "optionText": "Human Resources",
+        "field": "Business",
+        "weight": 3,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_BUS_HR"
+      },
+      {
+        "optionId": "sales",
+        "optionText": "Sales & Negotiation",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_BUS_SALES"
+      }
+    ]
+  },
+  {
+    "questionId": "Q2_ARTS",
+    "questionText": "How do you like to express creativity? (Select 1-2)",
+    "questionType": "multi-select",
+    "level": 2,
+    "options": [
+      {
+        "optionId": "drawing",
+        "optionText": "Drawing & Painting",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_ARTS_VISUAL"
+      },
+      {
+        "optionId": "writing",
+        "optionText": "Writing / Content Creation",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q3_ARTS_WRITING"
+      },
+      {
+        "optionId": "music",
+        "optionText": "Music / Singing",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_ARTS_MUSIC"
+      },
+      {
+        "optionId": "design",
+        "optionText": "Design / Fashion",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_ARTS_DESIGN"
+      },
+      {
+        "optionId": "photography",
+        "optionText": "Photography / Videography",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q3_ARTS_VISUAL"
+      },
+      {
+        "optionId": "drama",
+        "optionText": "Drama / Acting",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_ARTS_PERFORMING"
+      },
+     
+      {
+        "optionId": "human_behavior",
+        "optionText": "Human Behavior & Psychology",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Medical",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q3_ARTS_PSYCH"
+      },
+      {
+        "optionId": "society_culture",
+        "optionText": "Society & Culture",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_ARTS"
+      },
+      {
+        "optionId": "government_politics",
+        "optionText": "Government & Politics",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_ARTS_POLITICS"
+      },
+      {
+        "optionId": "law_justice",
+        "optionText": "Law & Justice System",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_ARTS_LAW"
+      },
+      {
+        "optionId": "teaching_education",
+        "optionText": "Teaching & Education",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_ARTS_EDUCATION"
+      },
+      {
+        "optionId": "economics_policy",
+        "optionText": "Economics & Public Policy",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q3_ARTS_ECON"
+      },
+      {
+        "optionId": "history_research",
+        "optionText": "History & Research",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q3_ARTS"
+      }
+    ]
+  },
+
+  {
+    "questionId": "Q3_ARTS_PSYCH",
+    "questionText": "Which psychology/social field interests you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "clinical_psychologist",
+        "optionText": "Clinical Psychologist",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 4,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "counselor",
+        "optionText": "Counselor / Therapist",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": "Medical",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "social_worker",
+        "optionText": "Social Worker",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_POLITICS",
+    "questionText": "Which political field interests you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "politician",
+        "optionText": "Politician / Public Servant",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "policy_analyst",
+        "optionText": "Policy Analyst",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "diplomat",
+        "optionText": "Diplomat / Foreign Service",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_LAW",
+    "questionText": "Which legal field interests you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "lawyer",
+        "optionText": "Lawyer / Attorney",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "judge",
+        "optionText": "Judge",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "legal_consultant",
+        "optionText": "Legal Consultant",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_EDUCATION",
+    "questionText": "Which education field interests you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "teacher",
+        "optionText": "Teacher / Professor",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "school_counselor",
+        "optionText": "School Counselor",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Medical",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "education_admin",
+        "optionText": "Education Administrator",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_ECON",
+    "questionText": "Which economics/policy field interests you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "economist",
+        "optionText": "Economist",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "public_policy",
+        "optionText": "Public Policy Analyst",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "development_specialist",
+        "optionText": "Development Specialist",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS",
+    "questionText": "Which arts/social science career appeals to you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "researcher",
+        "optionText": "Social Science Researcher",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "archivist",
+        "optionText": "Archivist / Museum Curator",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "anthropologist",
+        "optionText": "Anthropologist",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_TECH",
+    "questionText": "Which technology field would you like to pursue? (Select 1)",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "software_dev",
+        "optionText": "Software Developer",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "web_dev",
+        "optionText": "Web Developer",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "app_dev",
+        "optionText": "App Developer",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "ai_engineer",
+        "optionText": "AI/ML Engineer",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "cybersecurity",
+        "optionText": "Cybersecurity Expert",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "data_scientist",
+        "optionText": "Data Scientist",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "game_dev",
+        "optionText": "Game Developer",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 4,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_CS_WEB",
+    "questionText": "What type of web development interests you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "frontend",
+        "optionText": "Frontend (Design & Interface)",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 4,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "backend",
+        "optionText": "Backend (Server & Database)",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "fullstack",
+        "optionText": "Full Stack (Both)",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_CS_APP",
+    "questionText": "What type of app development interests you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "android",
+        "optionText": "Android Developer",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "ios",
+        "optionText": "iOS Developer",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "cross_platform",
+        "optionText": "Cross-Platform (React Native/Flutter)",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_CS_ADV",
+    "questionText": "Which advanced CS area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "ai_research",
+        "optionText": "AI Research Scientist",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "ml_engineer",
+        "optionText": "Machine Learning Engineer",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "computer_vision",
+        "optionText": "Computer Vision Engineer",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "nlp",
+        "optionText": "NLP Engineer",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_CS_GAME",
+    "questionText": "Which game development area excites you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "game_programmer",
+        "optionText": "Game Programmer",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "game_designer",
+        "optionText": "Game Designer",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "game_artist",
+        "optionText": "Game Artist",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "game_qa",
+        "optionText": "Game QA Tester",
+        "field": "CS",
+        "weight": 3,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_CS_SECURITY",
+    "questionText": "Which cybersecurity area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "network_security",
+        "optionText": "Network Security",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "app_security",
+        "optionText": "Application Security",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "ethical_hacking",
+        "optionText": "Ethical Hacking",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "forensics",
+        "optionText": "Digital Forensics",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_CS_DATA",
+    "questionText": "Which data science area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "data_analyst",
+        "optionText": "Data Analyst",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "data_engineer",
+        "optionText": "Data Engineer",
+        "field": "CS",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "business_intel",
+        "optionText": "Business Intelligence",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ENGINEERING",
+    "questionText": "Which engineering field attracts you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "mechanical",
+        "optionText": "Mechanical Engineering",
+        "field": "Engineering",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "electrical",
+        "optionText": "Electrical Engineering",
+        "field": "Engineering",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "civil",
+        "optionText": "Civil Engineering",
+        "field": "Engineering",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "chemical",
+        "optionText": "Chemical Engineering",
+        "field": "Engineering",
+        "weight": 4,
+        "secondaryField": "Medical",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "software_eng",
+        "optionText": "Software Engineering",
+        "field": "CS",
+        "weight": 5,
+        "secondaryField": "Engineering",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ENG_ROBOTICS",
+    "questionText": "Which robotics area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "robotics_design",
+        "optionText": "Robotics Designer",
+        "field": "Engineering",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "robotics_control",
+        "optionText": "Robotics Control Engineer",
+        "field": "Engineering",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "automation",
+        "optionText": "Automation Engineer",
+        "field": "Engineering",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_MEDICAL",
+    "questionText": "What type of medical career interests you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "doctor",
+        "optionText": "Doctor (MBBS)",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "dentist",
+        "optionText": "Dentist",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "pharmacist",
+        "optionText": "Pharmacist",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "nurse",
+        "optionText": "Nurse",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "physiotherapist",
+        "optionText": "Physiotherapist",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_MEDICAL_SPECIALIST",
+    "questionText": "Which medical specialization?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "eye_specialist",
+        "optionText": "Eye Specialist (Ophthalmologist)",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "heart_specialist",
+        "optionText": "Heart Specialist (Cardiologist)",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "brain_specialist",
+        "optionText": "Brain Specialist (Neurologist)",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "skin_specialist",
+        "optionText": "Skin Specialist (Dermatologist)",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_MEDICAL_SURGERY",
+    "questionText": "Which surgery area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "general_surgeon",
+        "optionText": "General Surgeon",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "neuro_surgeon",
+        "optionText": "Neurosurgeon",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "cardiac_surgeon",
+        "optionText": "Cardiac Surgeon",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_MEDICAL_PHARMACY",
+    "questionText": "Which pharmacy area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "community_pharm",
+        "optionText": "Community Pharmacist",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "clinical_pharm",
+        "optionText": "Clinical Pharmacist",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "research_pharm",
+        "optionText": "Pharmaceutical Researcher",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_MEDICAL_PSYCH",
+    "questionText": "Which psychology area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "clinical_psych",
+        "optionText": "Clinical Psychologist",
+        "field": "Medical",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "counseling",
+        "optionText": "Counseling Psychologist",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "child_psych",
+        "optionText": "Child Psychologist",
+        "field": "Medical",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_BUS_MARKETING",
+    "questionText": "Which marketing area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "digital_marketing",
+        "optionText": "Digital Marketing",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "social_media",
+        "optionText": "Social Media Marketing",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": "Arts",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "brand_manager",
+        "optionText": "Brand Manager",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_BUS_FINANCE",
+    "questionText": "Which finance area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "investment",
+        "optionText": "Investment Banking",
+        "field": "Business",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "financial_analyst",
+        "optionText": "Financial Analyst",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "wealth_manager",
+        "optionText": "Wealth Manager",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_BUS_ENTREPRENEUR",
+    "questionText": "What type of entrepreneur?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "startup_founder",
+        "optionText": "Startup Founder",
+        "field": "Business",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "small_business",
+        "optionText": "Small Business Owner",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "social_entrepreneur",
+        "optionText": "Social Entrepreneur",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_BUS_MANAGEMENT",
+    "questionText": "Which management area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "project_manager",
+        "optionText": "Project Manager",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "operations",
+        "optionText": "Operations Manager",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "product_manager",
+        "optionText": "Product Manager",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_BUS_ACCOUNTING",
+    "questionText": "Which accounting area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "public_accountant",
+        "optionText": "Public Accountant",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "auditor",
+        "optionText": "Auditor",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "tax_specialist",
+        "optionText": "Tax Specialist",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_BUS_HR",
+    "questionText": "Which HR area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "recruiter",
+        "optionText": "Recruiter",
+        "field": "Business",
+        "weight": 3,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "training",
+        "optionText": "Training & Development",
+        "field": "Business",
+        "weight": 3,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "compensation",
+        "optionText": "Compensation & Benefits",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_BUS_SALES",
+    "questionText": "Which sales area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "b2b_sales",
+        "optionText": "B2B Sales Representative",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "retail_sales",
+        "optionText": "Retail Sales Manager",
+        "field": "Business",
+        "weight": 3,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "account_manager",
+        "optionText": "Account Manager",
+        "field": "Business",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_VISUAL",
+    "questionText": "Which visual arts interest you?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "painter",
+        "optionText": "Painter",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "illustrator",
+        "optionText": "Illustrator",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "photographer",
+        "optionText": "Photographer",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_WRITING",
+    "questionText": "What kind of writing?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "author",
+        "optionText": "Author / Novelist",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "journalist",
+        "optionText": "Journalist",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "content_writer",
+        "optionText": "Content Writer",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "Business",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_MUSIC",
+    "questionText": "Which music area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "musician",
+        "optionText": "Musician",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "singer",
+        "optionText": "Singer",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "music_producer",
+        "optionText": "Music Producer",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_DESIGN",
+    "questionText": "Which design area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "graphic_designer",
+        "optionText": "Graphic Designer",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "fashion_designer",
+        "optionText": "Fashion Designer",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "interior_designer",
+        "optionText": "Interior Designer",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_PERFORMING",
+    "questionText": "Which performing arts?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "actor",
+        "optionText": "Actor",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "dancer",
+        "optionText": "Dancer",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "director",
+        "optionText": "Theater/Film Director",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_UIUX",
+    "questionText": "Which UI/UX area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "ui_designer",
+        "optionText": "UI Designer",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "ux_designer",
+        "optionText": "UX Designer",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "product_designer",
+        "optionText": "Product Designer",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q3_ARTS_ANIMATION",
+    "questionText": "Which animation area?",
+    "questionType": "single-select",
+    "level": 3,
+    "options": [
+      {
+        "optionId": "2d_animator",
+        "optionText": "2D Animator",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": "CS",
+        "secondaryWeight": 2,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "3d_animator",
+        "optionText": "3D Animator",
+        "field": "Arts",
+        "weight": 5,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      },
+      {
+        "optionId": "vfx_artist",
+        "optionText": "VFX Artist",
+        "field": "Arts",
+        "weight": 4,
+        "secondaryField": "CS",
+        "secondaryWeight": 3,
+        "nextQuestionId": "Q4_WORKSTYLE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q4_WORKSTYLE",
+    "questionText": "How do you prefer to work?",
+    "questionType": "multi-select",
+    "level": 4,
+    "options": [
+      {
+        "optionId": "team",
+        "optionText": "In a team / Collaborative",
+        "field": null,
+        "weight": 0,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q5_ENVIRONMENT"
+      },
+      {
+        "optionId": "alone",
+        "optionText": "Alone / Independently",
+        "field": null,
+        "weight": 0,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q5_ENVIRONMENT"
+      },
+      {
+        "optionId": "mixed",
+        "optionText": "Mix of both",
+        "field": null,
+        "weight": 0,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q5_ENVIRONMENT"
+      }
+    ]
+  },
+  {
+    "questionId": "Q5_ENVIRONMENT",
+    "questionText": "What type of workplace environment suits you? (Select 1-2)",
+    "questionType": "multi-select",
+    "level": 5,
+    "options": [
+      {
+        "optionId": "office",
+        "optionText": "Office / Corporate",
+        "field": "Business",
+        "weight": 1,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q6_CAREER_VALUE"
+      },
+      {
+        "optionId": "lab",
+        "optionText": "Lab / Research",
+        "field": "Medical",
+        "weight": 1,
+        "secondaryField": "Engineering",
+        "secondaryWeight": 1,
+        "nextQuestionId": "Q6_CAREER_VALUE"
+      },
+      {
+        "optionId": "outdoor",
+        "optionText": "Outdoors / Field Work",
+        "field": null,
+        "weight": 0,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q6_CAREER_VALUE"
+      },
+      {
+        "optionId": "studio",
+        "optionText": "Creative Studio",
+        "field": "Arts",
+        "weight": 1,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q6_CAREER_VALUE"
+      },
+      {
+        "optionId": "remote",
+        "optionText": "Remote / Work from home",
+        "field": "CS",
+        "weight": 1,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q6_CAREER_VALUE"
+      },
+      {
+        "optionId": "hospital",
+        "optionText": "Hospital / Clinic",
+        "field": "Medical",
+        "weight": 1,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q6_CAREER_VALUE"
+      },
+      {
+        "optionId": "site",
+        "optionText": "Construction Site",
+        "field": "Engineering",
+        "weight": 1,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q6_CAREER_VALUE"
+      }
+    ]
+  },
+  {
+    "questionId": "Q6_CAREER_VALUE",
+    "questionText": "What matters most in your future career? (Select 1)",
+    "questionType": "single-select",
+    "level": 6,
+    "options": [
+      {
+        "optionId": "money",
+        "optionText": "High Salary / Financial Success",
+        "field": "Business",
+        "weight": 2,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q7_FINAL"
+      },
+      {
+        "optionId": "balance",
+        "optionText": "Work-life balance",
+        "field": null,
+        "weight": 0,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q7_FINAL"
+      },
+      {
+        "optionId": "passion",
+        "optionText": "Doing what I love",
+        "field": "Arts",
+        "weight": 2,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q7_FINAL"
+      },
+      {
+        "optionId": "impact",
+        "optionText": "Making a difference / Helping others",
+        "field": "Medical",
+        "weight": 2,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q7_FINAL"
+      },
+      {
+        "optionId": "growth",
+        "optionText": "Learning & Growth opportunities",
+        "field": "CS",
+        "weight": 1,
+        "secondaryField": "Engineering",
+        "secondaryWeight": 1,
+        "nextQuestionId": "Q7_FINAL"
+      },
+      {
+        "optionId": "stability",
+        "optionText": "Job Security",
+        "field": null,
+        "weight": 0,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q7_FINAL"
+      },
+      {
+        "optionId": "creativity",
+        "optionText": "Creative Freedom",
+        "field": "Arts",
+        "weight": 2,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": "Q7_FINAL"
+      },
+      {
+        "optionId": "innovation",
+        "optionText": "Innovation & Building things",
+        "field": "Engineering",
+        "weight": 2,
+        "secondaryField": "CS",
+        "secondaryWeight": 1,
+        "nextQuestionId": "Q7_FINAL"
+      }
+    ]
+  },
+  {
+    "questionId": "Q7_FINAL",
+    "questionText": "Which statement describes you best?",
+    "questionType": "single-select",
+    "level": 7,
+    "options": [
+      {
+        "optionId": "creator",
+        "optionText": "I love creating new things",
+        "field": "Engineering",
+        "weight": 2,
+        "secondaryField": "CS",
+        "secondaryWeight": 2,
+        "nextQuestionId": null
+      },
+      {
+        "optionId": "helper",
+        "optionText": "I want to help people",
+        "field": "Medical",
+        "weight": 3,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": null
+      },
+      {
+        "optionId": "innovator",
+        "optionText": "I want to innovate & solve problems",
+        "field": "CS",
+        "weight": 3,
+        "secondaryField": "Engineering",
+        "secondaryWeight": 2,
+        "nextQuestionId": null
+      },
+      {
+        "optionId": "artist",
+        "optionText": "I want to express myself creatively",
+        "field": "Arts",
+        "weight": 3,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": null
+      },
+      {
+        "optionId": "leader",
+        "optionText": "I want to lead & manage",
+        "field": "Business",
+        "weight": 3,
+        "secondaryField": null,
+        "secondaryWeight": 0,
+        "nextQuestionId": null
+      }
+    ]
+  }
+]

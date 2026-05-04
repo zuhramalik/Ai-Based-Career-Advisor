@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.uni-suggestion-container .hero-title {
+  all: revert !important;
+  font-size: 1.8rem !important;
+  font-weight: 700 !important;
+  color: #f1f5f9 !important;
+  margin-bottom: 0.3rem !important;
+  letter-spacing: -0.02em !important;
+  font-family: 'Poppins', sans-serif !important;
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  background-clip: unset !important;
+  -webkit-text-fill-color: #f1f5f9 !important;
+  text-shadow: none !important;
+  text-align: center !important;
+  background-image: none !important;
+}
+
+.uni-suggestion-container .hero-title .career-name {
+  background: linear-gradient(135deg, #60a5fa, #a78bfa) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  font-size: 1.8rem !important;
+  font-weight: 700 !important;
+  display: inline-block !important;
+}
+
+.uni-suggestion-container .hero-section {
+  background: none !important;
+  background-image: none !important;
+}
+
+.uni-suggestion-container::before {
+  content: none !important;
+  display: none !important;
+}
+
+.uni-suggestion-container {
+  min-height: 100vh;
+  background-image: url('src/assets/pi.jpg') !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+  font-family: 'Poppins', 'Inter', sans-serif;
+  position: relative;
+  padding: 1.5rem;
+}
+
+.uni-suggestion-container::before {
+  content: '' !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: rgba(10, 15, 26, 0.85) !important;
+  z-index: 0 !important;
+  display: block !important;
+}
+
+.uni-suggestion-container > * {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.uni-suggestion-container .bg-gradient {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 30%, rgba(59, 130, 246, 0.06) 0%, transparent 60%),
+              radial-gradient(circle at 80% 70%, rgba(139, 92, 246, 0.06) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.uni-suggestion-container .hero-section,
+.uni-suggestion-container .universities-section,
+.uni-suggestion-container .header {
+  position: relative;
+  z-index: 2;
+}
+
+.uni-suggestion-container .bg-gradient {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 30%, rgba(59, 130, 246, 0.06) 0%, transparent 60%),
+              radial-gradient(circle at 80% 70%, rgba(139, 92, 246, 0.06) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.uni-suggestion-container .header {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 1rem;
+}
+
+.uni-suggestion-container .back-button {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  padding: 0.45rem 1.2rem;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.uni-suggestion-container .back-button:hover {
+  background: rgba(59, 130, 246, 0.15);
+  border-color: #3b82f6;
+  transform: translateX(-3px);
+}
+
+.uni-suggestion-container .hero-section {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-bottom: 2rem;
+  padding: 0.5rem;
+}
+
+.uni-suggestion-container .hero-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 0.3rem;
+  letter-spacing: -0.02em;
+  font-family: 'Poppins', sans-serif;
+}
+
+.uni-suggestion-container .hero-title .career-name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.uni-suggestion-container .hero-subtitle {
+  color: #64748b;
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.uni-suggestion-container .location-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  padding: 0.35rem 1rem;
+  border-radius: 30px;
+  margin: 0.5rem auto;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.uni-suggestion-container .location-text {
+  color: #94a3b8;
+  font-size: 0.75rem;
+}
+
+.uni-suggestion-container .location-text strong {
+  color: #60a5fa;
+  font-weight: 600;
+}
+
+.uni-suggestion-container .location-badge {
+  font-size: 0.7rem;
+  padding: 0.12rem 0.45rem;
+  border-radius: 20px;
+}
+
+.uni-suggestion-container .location-badge.same {
+  background: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+}
+
+.uni-suggestion-container .location-badge.other {
+  background: rgba(139, 92, 246, 0.12);
+  color: #a78bfa;
+}
+
+.uni-suggestion-container .reasoning-box {
+  background: #0f172a;
+  border-left: 3px solid #3b82f6;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  margin: 0.75rem auto;
+  max-width: 650px;
+  text-align: justify;
+}
+
+.uni-suggestion-container .reasoning-icon {
+  background: #3b82f6;
+  color: white;
+  padding: 0.15rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  margin-right: 1.6rem;
+}
+
+.uni-suggestion-container .reasoning-box p {
+  display: inline;
+  color: #94a3b8;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.uni-suggestion-container .fallback-message {
+  background: #0f172a;
+  border-left: 3px solid #3b82f6;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  margin: 0.75rem auto;
+  max-width: 650px;
+  text-align: justify;
+}
+
+.uni-suggestion-container .fallback-icon {
+  font-size: 1rem;
+  color: #3b82f6;
+}
+
+.uni-suggestion-container .fallback-message p {
+  display: inline;
+  color: #94a3b8;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  text-align: justify;
+}

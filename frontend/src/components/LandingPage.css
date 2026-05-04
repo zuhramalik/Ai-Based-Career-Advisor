@@ -1,0 +1,345 @@
+:root {
+  --card-radius: 16px;
+  --accent1: #4b2cff;
+  --accent2: #22b5cd;
+  --soft-gray: #1c1c1c;
+  --muted: #aaa;
+  --white: #ffffff;
+  --bg-dark: #121212;
+  --overlay-dark: rgba(0,0,0,0.6);
+  --error-color: #ff4b4b;
+  --success-color: #4bffa5;
+  --warning-color: #ffcc00;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(135deg, #121212 0%, #1b1b1b 100%);
+  color: var(--white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.landing-container {
+  background: rgba(18, 18, 18, 0.95);
+  border-radius: var(--card-radius);
+  box-shadow: 
+    0 20px 60px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 980px;
+  min-height: 600px;
+  transition: 0.6s ease-in-out;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.form-container {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  transition: all 0.6s ease-in-out;
+  width: 50%;
+  padding: 20px;
+}
+
+.sign-in-container {
+  left: 0;
+  z-index: 2;
+}
+
+.sign-up-container {
+  left: 0;
+  opacity: 0;
+  z-index: 1;
+}
+
+.landing-container.right-panel-active .sign-in-container {
+  transform: translateX(100%);
+  opacity: 0;
+  z-index: 1;
+}
+
+.landing-container.right-panel-active .sign-up-container {
+  transform: translateX(100%);
+  opacity: 1;
+  z-index: 5;
+  animation: showForm 0.6s ease forwards;
+}
+
+@keyframes showForm {
+  0%, 49.99% {
+    opacity: 0;
+    z-index: 1;
+  }
+  50%, 100% {
+    opacity: 1;
+    z-index: 5;
+  }
+}
+
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding: 12px 45px 12px 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s;
+}
+
+.password-input-wrapper input:focus {
+  border-color: #4285f4;
+  outline: none;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 50px;
+  top: 30%;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #666;
+  padding: 5px;
+  z-index: 2;
+}
+
+.toggle-password:hover {
+  color: #ffffff;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+.forms {
+  background: rgba(30, 30, 30, 0.85) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 0 40px;
+  height: 100%;
+  text-align: center;
+  border-radius: calc(var(--card-radius) - 4px);
+  box-shadow: 
+    0 0 30px rgba(255, 255, 255, 0.05),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+h1 {
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: var(--white);
+  font-size: 32px;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+p, span {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.6;
+  letter-spacing: 0.3px;
+  margin: 15px 0 25px;
+  color: var(--muted);
+  max-width: 400px;
+}
+
+a {
+  color: var(--accent1);
+  font-size: 13px;
+  text-decoration: none;
+  margin: 15px 0;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  position: relative;
+}
+
+a:hover {
+  color: var(--accent2);
+}
+
+a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--accent2);
+  transition: width 0.3s ease;
+}
+
+a:hover::after {
+  width: 100%;
+}
+
+button {
+  border: none;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: var(--white);
+  font-size: 13px;
+  border-radius: 30px;
+  font-weight: 600;
+  padding: 14px 45px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  transition: left 0.5s ease;
+  z-index: -1;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:hover::before {
+  left: 0;
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 5px 10px rgba(75, 44, 255, 0.2);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+button:disabled::before {
+  display: none;
+}
+
+button.ghost {
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: var(--white);
+}
+
+button.ghost::before {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+button.ghost:hover {
+  border-color: var(--white);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+.submit-btn {
+  margin-top: 20px;
+  width: 100%;
+  max-width: 300px;
+}
+
+input {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 15px 20px;
+  margin: 10px 0;
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  color: var(--white) !important;
+  caret-color: var(--accent2) !important;
+  font-size: 14px;
+  font-weight: 400;
+  transition: all 0.3s ease;
+  outline: none;
+  font-family: inherit;
+}
+
+input::placeholder {
+  color: var(--muted) !important;
+  opacity: 0.7;
+  font-weight: 300;
+}
+
+input:focus {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: var(--accent1);
+  transform: translateY(-1px);
+  box-shadow: 
+    0 5px 15px rgba(75, 44, 255, 0.2),
+    0 0 0 1px var(--accent1);
+}
+
+input.error {
+  border-color: var(--error-color);
+  background-color: rgba(255, 75, 75, 0.05);
+}
+
+.error-message button, 
+.success-message button,
+.error-message button.ghost,
+.success-message button.ghost,
+.error-message button:hover,
+.success-message button:hover,
+.error-message button::before,
+.success-message button::before {
+  all: unset !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 28px !important;
+  height: 28px !important;
+  background: rgba(255, 255, 255, 0.2) !important;
+  color: white !important;
+  font-size: 18px !important;
+  border-radius: 50% !important;
+  cursor: pointer !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.error-message button:hover,
+.success-message button:hover {
+  background: rgba(255, 255, 255, 0.4) !important;
+  transform: scale(1.05) !important;
+}
